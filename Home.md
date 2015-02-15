@@ -1,9 +1,3 @@
-IBM Model M USB Controller
-==========================
-
-Lawrence Wu edited this page Feb 2, 2015 · [28
-revisions](/antonizoon/antonizoon.github.io/wiki/IBM-Model-M-USB-Controller/_history)
-
 ![USB Controller
 Breadboard](https://camo.githubusercontent.com/8295f397d459eaa8c2f72fa44c0870db8b2ae8f9/687474703a2f2f692e696d6775722e636f6d2f756a4e4b7965552e6a7067)
 
@@ -25,7 +19,7 @@ keyboard is lucky enough to have a PS/2 socket:
     jacks. They also have a secret full NKRO ability, that simply cannot
     be realized through the PS/2 jack.
 -   The **Model M Terminal RJ-45** keyboards (which can be found for
-    dirt cheap at \$10-25) use an RJ-45 plug that is totally unusable
+    dirt cheap at $10-25) use an RJ-45 plug that is totally unusable
     with modern computers and cannot be converted.
 -   The **IBM Wheelwriter Series** of typewriters don't even have
     keyboard output of any kind. They're typewriters.
@@ -41,7 +35,7 @@ allows customizable key layouts (especially useful if you have a F13-F24
 row!).
 
 This way, you can buy a dirt cheap RJ-45 IBM Terminal keyboard for
-\$10-25, and pop in this \$40 USB controller board, giving you a
+$10-25, and pop in this $40 USB controller board, giving you a
 buckling spring keyboard for half the price of a comparable Model M.
 
 A custom USB Controller board for the Model M ranks as one of the [top
@@ -60,7 +54,7 @@ socket.](http://geekhack.org/index.php?topic=55676.0;nowap) You can even
 set your own custom keys by modifying the firmware.
 
 I modified his controller to work with a gutted IBM Personal Wheelwriter
-2, that I bought for \$10 and gutted for an [Accurate Emulation
+2, that I bought for $10 and gutted for an [Accurate Emulation
 Arcade](/antonizoon/antonizoon.github.io/wiki/Accurate-Emulation-Arcade).
 
 Model M and Wheelwriter Keyboards
@@ -79,7 +73,7 @@ Supported Models:
     which looks exactly the same, but has a RJ-45 jack that cannot be
     used with a computer, and has no Caps Lock/Num Lock LEDs. But just
     plug in this USB Controller and it's rescued from obsolescence. You
-    can usually find one of these for \$10-25, since nobody wants them.
+    can usually find one of these for $10-25, since nobody wants them.
 -   **IBM Wheelwriter** - The best typewriter ever made in the 80's and
     90's. It's keyboard uses the same kind of Trio-mate membrane
     connector, with 14 pins and 8pins (and two 15 pin sockets due to
@@ -91,7 +85,7 @@ Supported Models:
     and put the monitor on top of it.
     -   PLEASE, FOR THE LOVE OF GOD, DO NOT RIP OPEN A WORKING
         WHEELWRITER. If you find a working one at a thrift shop, sell it
-        on eBay for \$100-250. Don't reduce the supply of these valuable
+        on eBay for $100-250. Don't reduce the supply of these valuable
         typewriters. You can get a broken one for dirt cheap on eBay,
         and the keyboard will *always work*, regardless of whether the
         carriage is broken or the silicon is toast.
@@ -116,20 +110,20 @@ controller, just buy some new ones. These sockets are known as
 
 ### [](#parts)Parts
 
-The components should cost about \$40:
+The components should cost about $40:
 
--   \$15 - **Teensy 2.0** (Arduino Clone) - A cheap, tiny, and simple
+-   $15 - **Teensy 2.0** (Arduino Clone) - A cheap, tiny, and simple
     Arduino board with GPIO headers. The Teensy is used because it can
     report to the computer as a USB HID device, so it works just like
     any USB keyboard.
-    -   \$3 - **Pro Micro** (Arduino Clone) - Alternatively, [we could
+    -   $3 - **Pro Micro** (Arduino Clone) - Alternatively, [we could
         use a Pro
         Micro](http://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448.html),
         which is significantly cheaper than a Teensy. However, you get
         what you pay for; there's fewer outputs and it requires some pin
         shorting and command line tools to program with. But it's good
         for cost cutting.
--   \$3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` or
+-   $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` or
     `6-520415-6` - The keyboard membrane connects to the controller
     using these common, cheap Trio-Mate sockets. You can find them on
     Mouser:
@@ -155,7 +149,7 @@ The components should cost about \$40:
     -   For a more permanent fit, buy and solder on [some angle header
         pins](http://www.adafruit.com/products/1540) to the Trio-mate
         connector.
--   \$2 - **Triomate 8pin (2.54mm Pitch)** - The second segment of the
+-   $2 - **Triomate 8pin (2.54mm Pitch)** - The second segment of the
     keyboard plugs into an 8-pin Trio-mate socket. These come in
     `5-120628-8` locking and `5-520314-8` non-locking variants. Note
     that on most Wheelwriters, there are 7 extra pins on the right which
@@ -169,18 +163,18 @@ The components should cost about \$40:
         Components.](http://www.masterelectronics.com/te-connectivity-amp-brand/5-120628-8.html?p=10396912)
 -   **Electronics** - For quick and dirty prototyping, I first designed
     and debugged the setup on a solderless breadboard. Later on, I can
-    use Adafruit's solder board, or I can get a PCB printed for \$9
+    use Adafruit's solder board, or I can get a PCB printed for $9
     apiece.
-    -   \$5 - **Breadboard** - A simple plastic setup where all the
+    -   $5 - **Breadboard** - A simple plastic setup where all the
         vertical wires are connected. Unfortunately, the Trio-mate
         connectors have very short header pins, so use some kind of IC
         Socket to raise them up.
-        -   \$5 - **Adafruit PCB Breadboard** (Alternative) - A more
+        -   $5 - **Adafruit PCB Breadboard** (Alternative) - A more
             permanent, thinner, professional looking PCB-style
             breadboard, where you solder in the wires. All the thin
             permanence of a PCB, with the freedom of a solderless
             breadboard.
-        -   \$9 apiece - **Custom-printed PCB** (Alternative) - This is
+        -   $9 apiece - **Custom-printed PCB** (Alternative) - This is
             beyond my ability, but you can send a PCB design to
             small-run manufacturers for resale. I might actually try to
             sell some IBM Model M USB controllers if I figure everything
@@ -380,7 +374,7 @@ one, or if you can build one (through the difficult processor of
 soldering tiny resistors).
 
 There has to be a Teensy-based Alternative... It replaces all the little
-electronics with just one \$15 board.
+electronics with just one $15 board.
 
 -   [Deskthority - Xwhatit: Grand Unified IBM Capsense USB Controller
     Thread](http://deskthority.net/for-sale-f55/xwhatsit-s-grand-unified-ibm-capsense-usb-controller-thread-t7993.html)
