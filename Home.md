@@ -1,5 +1,5 @@
 ![USB Controller
-Breadboard](https://camo.githubusercontent.com/8295f397d459eaa8c2f72fa44c0870db8b2ae8f9/687474703a2f2f692e696d6775722e636f6d2f756a4e4b7965552e6a7067)
+Breadboard](http://i.imgur.com/ltkcI3g.jpg)
 
 > A drop-in Teensy USB replacement controller for the aging IBM Model M,
 > F/AT/XT/Terminal, and Wheelwriter Buckling Spring Keyboards.
