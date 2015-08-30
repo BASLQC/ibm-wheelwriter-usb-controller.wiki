@@ -112,10 +112,10 @@ controller, just buy some new ones. These sockets are known as
 
 The components should cost about $40:
 
--   $20 - **Teensy 2.0** (24 Dig. I/O pins) - A cheap, tiny, and simple microcontroller
+-   $20 - **Teensy 2.0** (24 usable pins) - A cheap, tiny, and simple microcontroller
     board. The Teensy is the bread and butter of custom keyboard makers, since it can
     report to the computer as a USB HID device, using Soarer's Keyboard Controller.
-    -   $24 [(or $8-10 for clones)](http://www.ebay.com/sch/i.html?_nkw=%22arduino+micro%22+ATmega32u4)) - **Arduino Micro** (24 Dig. I/O pins) - Unlike
+    -   $24 [(or $8-10 for clones)](http://www.ebay.com/sch/i.html?_nkw=%22arduino+micro%22+ATmega32u4)) - **Arduino Micro** (24 usable pins](https://geekhack.org/index.php?topic=53444.msg1242849#msg1242849)) - Unlike
         the first Arduino, this rendition uses the same Atmel microprocessor as the
         Teensy 2.0, so it is able to report as a USB HID device. 
         The Arduino Micro is Open Source hardware,
@@ -124,7 +124,7 @@ The components should cost about $40:
         stockpiles only buy the $24 genuine edition. So if you're impatient,
         stick with the Teensy, but if you're building in volume, this is
         the right board for you.
-    -   $11-15 - **Teensy LC** - These Teensy 3.1 ARM-based boards are
+    -   $11-15 - **Teensy LC** (24 usable pins) - These Teensy 3.1 ARM-based boards are
         half the price of a Teensy 2.0. However, Soarer's Keyboard Controller
         has not been and cannot be ported to this board, since the original
         author is MIA and no source code was posted. You will have to use TMK
