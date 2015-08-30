@@ -123,14 +123,19 @@ The components should cost about $40:
         what you pay for; there's fewer outputs and it requires some pin
         shorting and command line tools to program with. But it's good
         for cost cutting.
--   $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` or
-    `6-520415-6` - The keyboard membrane connects to the controller
+-   $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` - The keyboard membrane connects to the controller
     using these common, cheap Trio-Mate sockets. You can find them on
     Mouser:
     [315](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh)
     /
     [415](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520415-6/?qs=sGAEpiMZZMs7i6cT6ogu48LqJCttYIIuo4mn%252bIOGw7s%3d)
     or RS-Components.
+    -   Note that the `6-520315` series has conveniently
+        bent pins that stick well to breadboards and make soldering to perfboards
+        easier. There is also the `6-520415-6` series has straight pins that are a bit
+        more inconvenient to solder (and bounce right off breadboards), but they 
+        are only $0.74 apiece, compared to $2.13 for `315-6` bent pins. That's a
+        better deal for mass production.
     -   The socket is one pin bigger than you need, so just push the
         ribbon cable toward the left and leave the 16th pin unconnected.
         Unfortunately, even though the IBM Keyboards use 15-pin, TE
