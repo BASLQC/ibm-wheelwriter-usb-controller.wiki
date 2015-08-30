@@ -112,17 +112,23 @@ controller, just buy some new ones. These sockets are known as
 
 The components should cost about $40:
 
--   $15 - **Teensy 2.0** (Arduino Clone) - A cheap, tiny, and simple
+-   $20 - **Teensy 2.0** (Arduino Clone) - A cheap, tiny, and simple
     Arduino board with GPIO headers. The Teensy is used because it can
     report to the computer as a USB HID device, so it works just like
-    any USB keyboard.
-    -   $3 - **Pro Micro** (Arduino Clone) - Alternatively, [we could
+    any USB keyboard, using Soarer's Keyboard Controller.
+    -   $11-15 - **Teensy LC** - These Teensy 3.1 ARM-based boards are
+        half the price of a Teensy 2.0. However, Soarer's Keyboard Controller
+        has not been and cannot be ported to this board, since the original
+        author is MIA and no source code was posted. You will have to use TMK
+        or Nasu's firmware instead, which are significantly less intuitive to
+        configure. 
+<!--    -   $3 - **Pro Micro** (Arduino Clone) - Alternatively, [we could
         use a Pro
         Micro](http://deskthority.net/workshop-f7/how-to-use-a-pro-micro-as-a-cheap-controller-converter-like-soarer-s-t8448.html),
         which is significantly cheaper than a Teensy. However, you get
         what you pay for; there's fewer outputs and it requires some pin
         shorting and command line tools to program with. But it's good
-        for cost cutting.
+        for cost cutting. -->
 -   $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` - The keyboard membrane connects to the controller
     using these common, cheap Trio-Mate sockets. You can find them on
     Mouser:
@@ -158,8 +164,8 @@ The components should cost about $40:
     keyboard plugs into an 8-pin Trio-mate socket. These come in
     `5-120628-8` locking and `5-520314-8` non-locking variants. Note
     that on most Wheelwriters, there are 7 extra pins on the right which
-    uselessly loop back: just carefully cut them off (or use another
-    full 15-pin socket).
+    uselessly loop back. If you don't want to cut them off, buy a second
+    16-pin instead of an 8-pin socket.
     -   These are produced by [TE
         Connectivity](http://www.te.com/catalog/pn/en/5-120628-8) and
         can be found on
