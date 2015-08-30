@@ -112,10 +112,18 @@ controller, just buy some new ones. These sockets are known as
 
 The components should cost about $40:
 
--   $20 - **Teensy 2.0** (Arduino Clone) - A cheap, tiny, and simple
-    Arduino board with GPIO headers. The Teensy is used because it can
-    report to the computer as a USB HID device, so it works just like
-    any USB keyboard, using Soarer's Keyboard Controller.
+-   $20 - **Teensy 2.0** (24 Dig. I/O pins) - A cheap, tiny, and simple microcontroller
+    board. The Teensy is the bread and butter of custom keyboard makers, since it can
+    report to the computer as a USB HID device, using Soarer's Keyboard Controller.
+    -   $24 [(or $8-10 for clones)](http://www.ebay.com/sch/i.html?_nkw=%22arduino+micro%22+ATmega32u4)) - **Arduino Micro** (24 Dig. I/O pins) - Unlike
+        the first Arduino, this rendition uses the same Atmel microprocessor as the
+        Teensy 2.0, so it is able to report as a USB HID device. 
+        The Arduino Micro is Open Source hardware,
+        which makes [Chinese-made clones very prevalent and affordable.](http://www.ebay.com/sch/i.html?_nkw=%22arduino+micro%22+ATmega32u4) Of course,
+        the flip side is that e-packet shipping can take a month, and US
+        stockpiles only buy the $24 genuine edition. So if you're impatient,
+        stick with the Teensy, but if you're building in volume, this is
+        the right board for you.
     -   $11-15 - **Teensy LC** - These Teensy 3.1 ARM-based boards are
         half the price of a Teensy 2.0. However, Soarer's Keyboard Controller
         has not been and cannot be ported to this board, since the original
@@ -128,7 +136,8 @@ The components should cost about $40:
         which is significantly cheaper than a Teensy. However, you get
         what you pay for; there's fewer outputs and it requires some pin
         shorting and command line tools to program with. But it's good
-        for cost cutting. -->
+        for cost cutting. Unfortunately, it won't work for the Wheelwriter,
+        which requires 24-pins, and [this gives only 12-20 digital I/O pins.](https://geekhack.org/index.php?topic=53444.0) -->
 -   $2 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` - The keyboard membrane connects to the controller
     using these common, cheap Trio-Mate sockets. You can find them on
     Mouser:
