@@ -129,17 +129,17 @@ The components should cost about $40:
         what you pay for; there's fewer outputs and it requires some pin
         shorting and command line tools to program with. But it's good
         for cost cutting. -->
--   $3 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` - The keyboard membrane connects to the controller
+-   $2 - **Trio-mate 16pin (2.54mm Pitch)** `6-520315-6` - The keyboard membrane connects to the controller
     using these common, cheap Trio-Mate sockets. You can find them on
     Mouser:
     [315](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520315-6/?qs=sGAEpiMZZMvYKGyZxp8jxkA16bSpREuh)
     /
     [415](http://www.mouser.com/ProductDetail/TE-Connectivity/6-520415-6/?qs=sGAEpiMZZMs7i6cT6ogu48LqJCttYIIuo4mn%252bIOGw7s%3d)
     or RS-Components.
-    -   Note that the `6-520315` series has conveniently
-        bent pins that stick well to breadboards and make soldering to perfboards
-        easier. There is also the `6-520415-6` series has straight pins that are a bit
-        more inconvenient to solder (and bounce right off breadboards), but they 
+    -   The `6-520315` series has conveniently bent pins that stick well to breadboards 
+        and make soldering to perfboards easier. 
+    -   There is also the `6-520415-6` series, which has straight pins that are a bit
+        more inconvenient to solder (and bounce right off breadboards). However, they 
         are only $0.74 apiece, compared to $2.13 for `315-6` bent pins. That's a
         better deal for mass production.
     -   The socket is one pin bigger than you need, so just push the
@@ -153,13 +153,6 @@ The components should cost about $40:
         Alternatively, if you have a Wheelwriter, you can slice off the
         first (unused) pin and connect it to a [14-pin
         socket.](http://www.mouser.com/ProductDetail/TE-Connectivity-AMP/6-520315-4/?qs=sGAEpiMZZMvYKGyZxp8jxpnI3GWE%2ferf)
-    -   Also, if you're using a breadboard, you might want to hot glue
-        the Trio-mate to the board, since the PCB pins are too short to
-        sit well on a breadboard. Hot glue is easy to apply, easy to
-        remove.
-    -   For a more permanent fit, buy and solder on [some angle header
-        pins](http://www.adafruit.com/products/1540) to the Trio-mate
-        connector.
 -   $2 - **Triomate 8pin (2.54mm Pitch)** - The second segment of the
     keyboard plugs into an 8-pin Trio-mate socket. These come in
     `5-120628-8` locking and `5-520314-8` non-locking variants. Note
