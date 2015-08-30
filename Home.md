@@ -196,7 +196,7 @@ Plugging it in
 
 *Photo Credit: Sethstorm, should probably make my own*
 
-### Teensy 3.0 Pinout:
+### Teensy 2.0++ Pinout:
 
 (to the cable socket, in left to right order)
 
