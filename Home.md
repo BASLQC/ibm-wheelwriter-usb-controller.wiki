@@ -1,6 +1,8 @@
 ![USB Controller
 Breadboard](http://i.imgur.com/ltkcI3g.jpg)
 
+Git repository: https://github.com/BASLQC/ibm-wheelwriter-usb-controller/
+
 > A drop-in Teensy USB replacement controller for the aging IBM Model M,
 > F/AT/XT/Terminal, and Wheelwriter Buckling Spring Keyboards.
 
@@ -268,8 +270,50 @@ Since the Teensy 2.0 is very short, some pins are placed in inconvenient
 locations. I simply solder a header pin pointing up, and use a F-M
 jumper pin to
 
-Creating the Teensy Firmware
+Creating and Flashing the Teensy Firmware
 ----------------------------
+
+### Set up Teensy Loader
+
+1. First, set up the [Teensy loader.](https://www.pjrc.com/teensy/loader.html) It works on Windows, Mac OS X, and Linux. 
+2. Plug in the Teensy with a Mini-USB cable.
+3. Start the Teensy Loader.
+  * Make sure to run as root, with `sudo`.
+4. Press the button on the Teensy to enter bootloader mode.
+
+### Install Soarer's Controller
+
+1. In the Teensy Loader, click the **Open HEX File Button**.
+2. Select the right HEX file for your Teensy Variant:
+  * Teensy 2.0: `ATMega32u4`
+  * Teensy 2.0++: `AT90USB1286`
+3. Click the **Program** button.
+4. Click the **Restart** button.
+
+### Configure Soarer's Controller
+
+First, git clone [this repository.](https://github.com/BASLQC/ibm-wheelwriter-usb-controller)
+
+1. From the `tools/` folder, extract the binaries and put them in the `config/` folder.
+2. Then, go to the `config/` folder. Choose a config to use, and modify them if necessary.
+3. Finally, send a config over to the teensy. For example, we will use `ww2-teensy2plus.sc` .
+  * Make sure to run all commands as root, with `sudo`.
+
+    sudo ./scas ww2-teensy2plus.sc output.scb
+    sudo ./scwr output.scb
+
+### Keyboard Configs to use
+
+I've produced some keyboard configs for various types and keyboards to work with:
+
+https://github.com/BASLQC/ibm-wheelwriter-usb-controller/tree/master/configs 
+
+* IBM Model M
+* IBM Personal Wheelwriter 2/1000
+* IBM Wheelwriter 3
+* IBM Wheelwriter 5
+
+### Wheelwriter
 
 [Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map
 for](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033)[Soarer's
