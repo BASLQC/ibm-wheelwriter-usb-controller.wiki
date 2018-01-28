@@ -241,30 +241,31 @@ Plugging it in
 Since I only had a Teensy 2.0 on hand (which has fewer pins), I had to
 make do with this layout:
 
-    Strobe pins, 13 pin strip (1 = leftmost pin as pictured above)
-    1 : D0
-    2 : D1
-    3 : D2
-    4 : D3
-    5 : D4
-    6 : C0
-    7 : C1
-    8 : C2
-    9 : C3
-    10: C4
-    11: C5
-    12: C6
-    13: C7
-
+    1: B0
+    2: B1
+    3: B2
+    4: B3
+    5: B7
+    6: D0
+    7: D1
+    8: D2
+    9: D3
+    10: C6
+    11: C7
+    12: B4
+    13: D7
+    14: E6 
+    15: D4
+   
     Sense pins, 8 pin strip (1 = left most pin)
     1: F0
     2: F1
-    3: F2
-    4: F3
-    5: F4
-    6: F5
-    7: F6
-    8: F7
+    3: F4
+    4: F5
+    5: F6
+    6: F7
+    7: B6
+    8: B5
 
 Since the Teensy 2.0 is very short, some pins are placed in inconvenient
 locations. I simply solder a header pin pointing up, and use a F-M
