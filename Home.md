@@ -254,8 +254,6 @@ make do with this layout:
     11: C7
     12: B4
     13: D7
-    14: E6 
-    15: D4
    
     Sense pins, 8 pin strip (1 = left most pin)
     1: F0
