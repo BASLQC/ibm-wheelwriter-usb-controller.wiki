@@ -207,6 +207,11 @@ Plugging it in
 
 *Photo Credit: Sethstorm, should probably make my own*
 
+![](https://i.imgur.com/CM9IbYS.jpg)
+The ActionWriter is compatible with this guide. Shown above is the connection to a Teensy 2.0 as
+well as an illustration of the importance of properly planning breadboard/PCB layouts. Thinking 
+harder could have significantly reduced the cabley mess pictured. 
+
 ### Teensy 2.0++ Pinout:
 
 (to the cable socket, in left to right order)
@@ -317,7 +322,8 @@ https://github.com/BASLQC/ibm-wheelwriter-usb-controller/tree/master/configs
 [Sethstorm from Geekhack already made a Wheelwriter to Teensy Matrix map
 for](http://geekhack.org/index.php?topic=55676.msg1372033#msg1372033)[Soarer's
 Firmware](http://deskthority.net/workshop-f7/soarer-s-keyboard-controller-firmware-t6767.html)
-here.
+here. The ActionWriter is not identical to the Wheelwriter but there are enough similarities that 
+this template will need only minimal tweaking for use on ActionWriters as well. 
 
 1.  First, install the Teensy Loader, and check if you can load firmware
     to the Teensy.
